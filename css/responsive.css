@@ -1,0 +1,79 @@
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 992px) {
+    .nav-links {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        height: 60px;
+    }
+
+    .main-nav {
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: var(--white);
+        box-shadow: var(--box-shadow);
+        display: none;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .burger-menu {
+        display: flex;
+    }
+
+    .btn-connexion {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        gap: 30px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    .events-grid.list-view .event-card {
+        flex-direction: column;
+        max-height: none;
+    }
+
+    .events-grid.list-view .event-card img {
+        width: 100%;
+        height: 200px;
+    }
+}

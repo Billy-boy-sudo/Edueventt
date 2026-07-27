@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "titre": "Conférence : Intelligence Artificielle et Société",
+    "categorie": "Conférence",
+    "date": "2026-07-15",
+    "heure": "14:00",
+    "lieu": "Laboratoire informatique",
+    "description": "Une exploration des impacts de l'IA sur le monde professionnel et universitaire. Intervenants : professeurs de la FSG et experts invités.",
+    "organisateur": "Département Informatique",
+    "faculte": "FSG",
+    "places_total": 170,
+    "places_restantes": 87,
+    "image": "images/events/artificiel.jpg",
+    "commentaires": [
+      {"auteur": "Sophie M.", "texte": "Très intéressant, hâte d'y être !"},
+      {"auteur": "Marc L.", "texte": "Enfin une conférence sur ce sujet au campus."}
+    ]
+  },
+  {
+    "id": 2,
+    "titre": "Atelier HTML5 & CSS3 pour débutants",
+    "categorie": "Atelier",
+    "date": "2026-07-18",
+    "heure": "10:00",
+    "lieu": "Salle B-206",
+    "description": "Apprenez à créer des pages web modernes avec les standards du web. Apportez votre ordinateur portable.",
+    "organisateur": "Club Web FSG",
+    "faculte": "FSG",
+    "places_total": 30,
+    "places_restantes": 12,
+    "image": "images/events/atelier.jpg",
+    "commentaires": [
+      {"auteur": "Jean D.", "texte": "Excellent pour débuter !"}
+    ]
+  },
+  {
+    "id": 3,
+    "titre": "Tournoi de football inter-facultés",
+    "categorie": "Sport",
+    "date": "2026-07-20",
+    "heure": "16:00",
+    "lieu": "Terrain parc saint-victor",
+    "description": "Venez soutenir votre faculté lors de ce tournoi amical. Inscriptions par équipe de 11 joueurs.",
+    "organisateur": "Service des Sports",
+    "faculte": "Toutes",
+    "places_total": 400,
+    "places_restantes": 0,
+    "image": "images/events/ballon.jpg",
+    "commentaires": [
+      {"auteur": "Alice T.", "texte": "Mon équipe est prête !"},
+      {"auteur": "Chednerson R.", "texte": "Dommage que ce soit complet."}
+    ]
+  },
+  {
+    "id": 4,
+    "titre": "Journée culturelle : Haïti au-delà des clichés",
+    "categorie": "Culture",
+    "date": "2026-07-22",
+    "heure": "09:00",
+    "lieu": "Espace culturel du campus",
+    "description": "Conférences, expositions et dégustations pour célébrer la richesse culturelle haïtienne.",
+    "organisateur": "Faculté des Arts et des Sciences de l'Éducation",
+    "faculte": "FASE",
+    "places_total": 100,
+    "places_restantes": 54,
+    "image": "images/events/culturel.jpg",
+    "commentaires": []
+  },
+  {
+    "id": 5,
+    "titre": "Séminaire : Gestion durable de l'environnement",
+    "categorie": "Conférence",
+    "date": "2026-07-25",
+    "heure": "10:00",
+    "lieu": "Salle de conférence FSTEAT",
+    "description": "Les enjeux de la préservation de l'environnement en Haïti, organisé par la FSTEAT.",
+    "organisateur": "FSTEAT",
+    "faculte": "FSTEAT",
+    "places_total": 80,
+    "places_restantes": 45,
+    "image": "images/events/environnement.jpg",
+    "commentaires": [
+      {"auteur": "Chouna C.", "texte": "Sujet crucial pour notre pays."}
+    ]
+  },
+  {
+    "id": 6,
+    "titre": "Hackathon EduTech 2026",
+    "categorie": "Atelier",
+    "date": "2026-07-28",
+    "heure": "08:00",
+    "lieu": "Laboratoire informatique",
+    "description": "48h pour développer une application innovante pour l'éducation. Prix à gagner.",
+    "organisateur": "Département Informatique & Club Innovation",
+    "faculte": "FSG",
+    "places_total": 40,
+    "places_restantes": 8,
+    "image": "images/events/hacker.jpg",
+    "commentaires": []
+  },
+  {
+    "id": 7,
+    "titre": "Soutenance de thèse : Modélisation des bassins versants",
+    "categorie": "Soutenance",
+    "date": "2026-07-21",
+    "heure": "14:30",
+    "lieu": "Auditorium",
+    "description": "Présentation des travaux de recherche de M. Jean-Baptiste, doctorant en Sciences de la Terre.",
+    "organisateur": "FSTEAT",
+    "faculte": "FSTEAT",
+    "places_total": 50,
+    "places_restantes": 25,
+    "image": "images/events/bassin.jpg",
+    "commentaires": []
+  },
+  {
+    "id": 8,
+    "titre": "Forum des métiers de la santé",
+    "categorie": "Forum",
+    "date": "2026-08-01",
+    "heure": "09:00",
+    "lieu": "Batiment D salle D-204 ",
+    "description": "Rencontres avec des professionnels de la santé, stands d'information, simulations.",
+    "organisateur": "Faculté des Sciences de la Santé",
+    "faculte": "FSS",
+    "places_total": 300,
+    "places_restantes": 210,
+    "image": "images/events/forum.jpg",
+    "commentaires": [
+      {"auteur": "Dr. Pierre Michel", "texte": "Une belle opportunité pour nos étudiants."}
+    ]
+  }
+]
